@@ -44,14 +44,13 @@ def _env_flag(name, default):
     return value.strip().lower() not in ("0", "false", "no", "off", "")
 
 
-TO_NAME = _env_text("BOUQUET_TO", "A")  
-FROM_NAME = _env_text("BOUQUET_FROM", "Red Ivan Clay")
-SIGNATURE = _env_text("BOUQUET_SIGNATURE", "this is what happens when i hyperfixate/get bored lmao by " + FROM_NAME + ",,,")
+TO_NAME = _env_text("BOUQUET_TO", "Aqui")  
+FROM_NAME = _env_text("BOUQUET_FROM", "Aubrey")
+SIGNATURE = _env_text("BOUQUET_SIGNATURE", "this is what happens when i get bored " + FROM_NAME + ",,,")
 
 
 MESSAGES = [
     "If I had a single flower for every time I think about you, I could walk forever in my garden.",
-    "A flower cannot blossom without sunshine, and a man cannot live without love.",
     "roses are #ff005f, violets are #af87ff, i built this whole bouquet in code because i was so very bored,,, argh",
     "no water, no sunlight, just a little python",
     "",
